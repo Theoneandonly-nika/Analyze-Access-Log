@@ -1,0 +1,8 @@
+report/
+*.log
+*.csv
+*.csv.gz
+*.mmdb
+.env
+.venv/
+__pycache__/
