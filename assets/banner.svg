@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+<title id="title">Apache Log Forensics</title>
+<desc id="description">Turn access logs into traffic patterns worth investigating.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111b2b"/><stop offset="1" stop-color="#0b111c"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#77b9ff" stop-opacity=".17"/><stop offset="1" stop-color="#77b9ff" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#c7d8ef" stroke-opacity=".035"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<ellipse cx="1080" cy="145" rx="260" ry="220" fill="url(#glow)"/>
+<path d="M64 0H1136" stroke="#77b9ff" stroke-width="3" opacity=".7"/>
+<text x="64" y="65" fill="#77b9ff" font-size="12" font-family="ui-monospace,monospace" letter-spacing="2">TRAFFIC / ANALYSIS</text>
+<text x="61" y="132" fill="#f2f6fc" font-size="48" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif" letter-spacing="-1.4">Apache Log Forensics</text>
+<text x="64" y="174" fill="#a8b8cc" font-size="17" font-family="DejaVu Sans,Arial,sans-serif">Turn access logs into traffic patterns worth investigating.</text>
+<rect x="64" y="221" width="71.2" height="28" rx="14" fill="#77b9ff" fill-opacity="0.09" stroke="#77b9ff" stroke-opacity="0.28"/><text x="78" y="240" fill="#77b9ff" font-size="11" font-family="ui-monospace,monospace" letter-spacing="0.6">PYTHON</text><rect x="145.2" y="221" width="164.8" height="28" rx="14" fill="#77b9ff" fill-opacity="0.09" stroke="#77b9ff" stroke-opacity="0.28"/><text x="159.2" y="240" fill="#77b9ff" font-size="11" font-family="ui-monospace,monospace" letter-spacing="0.6">BEHAVIORAL ANALYSIS</text><rect x="320.0" y="221" width="164.8" height="28" rx="14" fill="#77b9ff" fill-opacity="0.09" stroke="#77b9ff" stroke-opacity="0.28"/><text x="334.0" y="240" fill="#77b9ff" font-size="11" font-family="ui-monospace,monospace" letter-spacing="0.6">INTERACTIVE REPORTS</text>
+<g transform="translate(995 78)" fill="none" stroke="#77b9ff" stroke-width="1.5">
+ <rect x="0" y="0" width="126" height="126" rx="18" stroke-opacity=".2"/>
+ <path d="M22 85L43 65L62 77L83 37L104 49" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle cx="22" cy="85" r="4" fill="#111b2b"/><circle cx="43" cy="65" r="4" fill="#111b2b"/><circle cx="62" cy="77" r="4" fill="#111b2b"/><circle cx="83" cy="37" r="4" fill="#111b2b"/><circle cx="104" cy="49" r="4" fill="#111b2b"/>
+ <path d="M22 102H104" stroke-opacity=".25"/>
+</g>
+</svg>
